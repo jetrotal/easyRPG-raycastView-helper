@@ -1,0 +1,14 @@
+{
+  "tag": "div",
+  "attrs": {
+    "class": "tab-pane",
+    "id": "tab-rules"
+  },
+  "children": [
+    "rulesearch.html",
+    "composites_0.html",
+    "collections_cycles_0.html",
+    "upper_tile_rules_0.html",
+    "lower_tile_rules_0.html"
+  ]
+}

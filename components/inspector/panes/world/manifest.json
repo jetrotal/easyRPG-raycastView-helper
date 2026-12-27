@@ -1,0 +1,129 @@
+{
+  "tag": "div",
+  "attrs": {
+    "class": "tab-pane",
+    "id": "tab-world"
+  },
+  "children": [
+    {
+      "tag": "details",
+      "attrs": {
+        "class": "section-card",
+        "open": true
+      },
+      "children": [
+        "general/part_1.html",
+        {
+          "tag": "div",
+          "attrs": {
+            "class": "section-body"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "grid2"
+              },
+              "children": [
+                "general/wlegacyterrain/grid2/field.html",
+                "general/wlegacyterrain/grid2/field_2.html"
+              ]
+            },
+            "general/wlegacyterrain/wlegacyterrain.html"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "details",
+      "attrs": {
+        "class": "section-card"
+      },
+      "children": [
+        "boundary_floor/part_1.html",
+        {
+          "tag": "div",
+          "attrs": {
+            "class": "section-body"
+          },
+          "children": [
+            "boundary_floor/bdnull/bdnull.html",
+            {
+              "tag": "div",
+              "attrs": {
+                "id": "bdFields",
+                "class": "section-fields"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "class": "grid2"
+                  },
+                  "children": [
+                    "boundary_floor/bdnull/bdfields/bdheightnull/field.html",
+                    "boundary_floor/bdnull/bdfields/bdheightnull/bdheightnull.html"
+                  ]
+                },
+                "boundary_floor/bdnull/bdfields/bdtilerow.html",
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "id": "bdMapTileRow",
+                    "class": "grid2",
+                    "style": "display:none"
+                  },
+                  "children": [
+                    "boundary_floor/bdnull/bdfields/bdmaptilerow/bdmapx.html",
+                    "boundary_floor/bdnull/bdfields/bdmaptilerow/bdmapz.html"
+                  ]
+                },
+                "boundary_floor/bdnull/bdfields/bdtexturerow.html"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "details",
+      "attrs": {
+        "class": "section-card"
+      },
+      "children": [
+        "tile_swaps/part_1.html",
+        {
+          "tag": "div",
+          "attrs": {
+            "class": "section-body"
+          },
+          "children": [
+            "tile_swaps/tsnull/hint.html",
+            "tile_swaps/tsnull/tsnull.html",
+            "tile_swaps/tsnull/tsfields.html"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "details",
+      "attrs": {
+        "class": "section-card"
+      },
+      "children": [
+        "terrain_heights/part_1.html",
+        {
+          "tag": "div",
+          "attrs": {
+            "class": "section-body"
+          },
+          "children": [
+            "terrain_heights/thnull/hint.html",
+            "terrain_heights/thnull/thnull.html",
+            "terrain_heights/thnull/thfields.html"
+          ]
+        }
+      ]
+    }
+  ]
+}

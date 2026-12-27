@@ -1,0 +1,38 @@
+<div class="toolbar">
+  <div class="btn-group" id="viewBtns">
+    <button type="button" data-view="full" class="active">Full (30×16)</button>
+    <button type="button" data-view="lower">Lower (0–161)</button>
+    <button type="button" data-view="upper">Upper (0–143)</button>
+  </div>
+  <div class="sep"></div>
+  <div class="toolbar-group" title="Canvas zoom (Ctrl + Mouse Wheel)">
+    <button type="button" class="icon-btn btn-sm" id="btnZoomOut" title="Zoom out">−</button>
+    <select id="zoomSel" style="width:auto;padding:2px 6px">
+      <option value="1">1×</option>
+      <option value="2" selected>2×</option>
+      <option value="3">3×</option>
+      <option value="4">4×</option>
+    </select>
+    <button type="button" class="icon-btn btn-sm" id="btnZoomIn" title="Zoom in">+</button>
+  </div>
+  <div class="sep"></div>
+  <label><input type="checkbox" id="chkGrid" checked> Grid</label>
+  <label><input type="checkbox" id="chkIds"> IDs</label>
+  <label><input type="checkbox" id="chkRegions" checked> Regions</label>
+  <label><input type="checkbox" id="chkBadges" checked> Rules</label>
+  <div class="sep"></div>
+  <label title="Key out background color for preview and Clean PNG"><input type="checkbox" id="chkRemoveTrans" checked> Key BG</label>
+  <span class="color-swatch" id="transSwatch" title="Current transparent key color"></span>
+  <button type="button" class="btn-sm" id="btnEyedropper" title="Pick transparent color from chipset">Pick</button>
+  <button type="button" class="btn-sm" id="btnAutoKey" title="Auto-detect from upper tile 0 (col 18, row 8)">Auto</button>
+  <label title="RGB per-channel tolerance">Tol
+    <input type="number" id="numTol" min="0" max="64" value="2" style="width:46px;padding:2px 5px">
+  </label>
+  <select id="bgSel" title="Preview backdrop behind transparent pixels" style="width:auto;padding:2px 6px">
+    <option value="bg-checker">Checker</option>
+    <option value="bg-dark">Dark</option>
+    <option value="bg-slate">Slate</option>
+    <option value="bg-sky">Sky</option>
+    <option value="bg-magenta">Magenta</option>
+  </select>
+</div>

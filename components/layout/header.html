@@ -1,0 +1,23 @@
+<header>
+  <h1>
+    EasyRPG <span>Raycast</span> Helper
+    <span class="version-tag">v3 Schema</span>
+  </h1>
+  <button class="file-btn primary" type="button" id="btnUploadTrigger">
+    Upload Chipset
+    <input id="imgInput" type="file" accept="image/png,image/bmp,image/*">
+  </button>
+  <button id="btnDownloadPng" type="button" disabled title="Export chipset PNG with transparent background removed">Clean PNG</button>
+  <div class="sep"></div>
+  <button id="btnUndo" type="button" disabled title="Undo (Ctrl+Z)">Undo</button>
+  <button id="btnRedo" type="button" disabled title="Redo (Ctrl+Y)">Redo</button>
+  <div class="sep"></div>
+  <button type="button" id="btnLoadJsonTrigger">
+    Load JSON
+    <input id="jsonInput" type="file" accept=".json,application/json,text/plain" style="display:none">
+  </button>
+  <button id="btnPasteJson" type="button">Paste JSON</button>
+  <button id="btnSaveJson" type="button" class="primary">Download JSON</button>
+  <div class="spacer"></div>
+  <button id="btnClearAll" type="button" class="danger">Reset</button>
+</header>

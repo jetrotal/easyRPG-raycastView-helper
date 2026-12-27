@@ -1,0 +1,21 @@
+{
+  "tag": "div",
+  "attrs": {
+    "class": "tab-pane",
+    "id": "tab-heightmap"
+  },
+  "children": [
+    "heightmap_regions.html",
+    {
+      "tag": "div",
+      "attrs": {
+        "id": "hmFields",
+        "class": "section-fields"
+      },
+      "children": [
+        "regions_heightmap_regions/regions_heightmap_regions.html",
+        "regions_heightmap_regions/grid_json_heightmap_grid.html"
+      ]
+    }
+  ]
+}

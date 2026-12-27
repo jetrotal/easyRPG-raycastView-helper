@@ -1,0 +1,24 @@
+<div class="card">
+    <h3>
+      <span>Heightmap &amp; Regions</span>
+      <span class="summary-meta" id="hmCountMeta">0 regions</span>
+    </h3>
+    <p class="hint">
+      Configure floor elevation overrides via a global default, region boxes, or a 2D height grid
+      (<code>world.heightmap</code>).
+    </p>
+    <div class="row" style="gap:14px">
+      <label class="check-row" title="Emit world.heightmap: null to clear all heightmap data">
+        <input type="checkbox" id="hmNull"> <code>heightmap: null</code>
+      </label>
+      <label class="check-row">
+        <input type="checkbox" id="hmClear"> clear previous
+      </label>
+    </div>
+    <div id="hmDefaultWrap" class="grid2 section-fields">
+      <div class="field">
+        <label for="hmDefault">default height</label>
+        <input type="number" id="hmDefault" step="0.1" placeholder="(none)">
+      </div>
+    </div>
+  </div>

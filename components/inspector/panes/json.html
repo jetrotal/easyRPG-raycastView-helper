@@ -1,0 +1,28 @@
+<div class="tab-pane" id="tab-json">
+  <div class="card" style="flex:1">
+    <h3>
+      <span>Generated JSON</span>
+      <span class="row" style="gap:4px">
+        <button type="button" id="btnCopyPretty" class="btn-sm">Copy</button>
+        <button type="button" id="btnCopyMin" class="btn-sm" title="Compact single-line JSON for EasyRPG event commands">Copy 1-Line</button>
+      </span>
+    </h3>
+    <div class="row" style="justify-content:space-between">
+      <label class="check-row" style="font-size:11px;color:var(--muted)">
+        <input type="checkbox" id="chkIncludeNames"> Include <code>_name</code> in composites
+      </label>
+      <label class="check-row" style="font-size:11px;color:var(--muted)">
+        <input type="checkbox" id="chkEmitEnabledFalse"> <code>enabled: false</code>
+      </label>
+    </div>
+    <div class="json-meta">
+      <span id="jsonStats">0 bytes · 1-line: 2 chars</span>
+      <span>Matches <code>raycast_json.cpp</code></span>
+    </div>
+    <textarea id="jsonOut" readonly style="flex:1;min-height:360px"></textarea>
+    <p class="hint">
+      Lower tile indices: <code>0–161</code> · Upper tile indices: <code>0–143</code> (<code>0</code> is empty).
+      Unknown keys loaded from external JSON are preserved.
+    </p>
+  </div>
+</div>

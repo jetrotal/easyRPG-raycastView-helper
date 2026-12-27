@@ -1,0 +1,22 @@
+:root {
+  --bg: #101218;
+  --panel: #171b22;
+  --panel2: #1f2530;
+  --panel3: #272e3c;
+  --border: #2f3747;
+  --border-strong: #434f66;
+  --text: #e8ecf4;
+  --muted: #8c97ab;
+  --dim: #646f84;
+  --accent: #4c9aff;
+  --accent-hover: #6cb0ff;
+  --accent-soft: rgba(76, 154, 255, 0.14);
+  --green: #38c172;
+  --amber: #f5a623;
+  --red: #e55353;
+  --purple: #a779e9;
+  --cyan: #38bdf8;
+  --pink: #f472b6;
+  --radius: 6px;
+  --radius-sm: 4px;
+}

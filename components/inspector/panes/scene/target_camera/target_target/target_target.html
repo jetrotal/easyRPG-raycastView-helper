@@ -1,0 +1,26 @@
+<div class="sub-card">
+        <div class="sub-card-head">
+          <span>Target (<code>target</code>)</span>
+        </div>
+        <div class="field">
+          <label for="tgtMode">mode</label>
+          <select id="tgtMode">
+            <option value="">(default: player)</option>
+            <option value="player">player (follow player)</option>
+            <option value="point">point (orbit world point)</option>
+            <option value="none">none (free world camera)</option>
+          </select>
+        </div>
+        <div class="field" id="tgtPosRow" style="display:none">
+          <label>position <span>[X east/west, Y elevation, Z north/south]</span></label>
+          <div class="grid3">
+            <input type="number" id="tgtPosX" step="0.1" placeholder="X (0)">
+            <input type="number" id="tgtPosY" step="0.1" placeholder="Y elev (0)">
+            <input type="number" id="tgtPosZ" step="0.1" placeholder="Z (0)">
+          </div>
+        </div>
+        <label class="check-row" id="tgtElevRelRow" style="display:none">
+          <input type="checkbox" id="tgtElevRel" checked>
+          elevation_relative (add floor height)
+        </label>
+      </div>

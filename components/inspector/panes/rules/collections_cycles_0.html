@@ -1,0 +1,16 @@
+<div class="card">
+    <h3>
+      <span>Collections &amp; Cycles (<span id="cntCols">0</span>)</span>
+      <span class="row" style="gap:6px">
+        <label class="check-row rule-null-toggle" title="Emit world.tiles.collections: null">
+          <input type="checkbox" id="colsNull"> null
+        </label>
+        <button type="button" id="btnAddCollection" class="btn-sm">+ Tiles</button>
+        <button type="button" id="btnAddCycle" class="btn-sm">+ Cycle</button>
+      </span>
+    </h3>
+    <p class="hint">Shared upper-tile groups or auto-rotating directional cycles (<code>world.tiles.collections</code>). Click an entry to open the visual cross &amp; turntable editor.</p>
+    <div id="colsFields" class="section-fields">
+      <div id="colsList" class="list-stack"></div>
+    </div>
+  </div>

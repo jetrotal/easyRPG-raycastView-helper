@@ -1,0 +1,41 @@
+<div class="sub-card">
+        <div class="sub-card-head">
+          <span>Sky</span>
+          <span class="row" style="gap:10px">
+            <label class="check-row" title="Emit environment.sky: null to clear sky"><input type="checkbox" id="skyNull"> null</label>
+            <label class="check-row"><input type="checkbox" id="skyEnabled" checked> enabled</label>
+          </span>
+        </div>
+        <div id="skyFields" style="display:flex;flex-direction:column;gap:8px">
+          <div class="grid2">
+            <div class="field">
+              <label for="skyMode">mode</label>
+              <select id="skyMode">
+                <option value="">(default: flat)</option>
+                <option value="flat">flat</option>
+                <option value="perspective">perspective</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="skyHeight">height (≥ 0.5)</label>
+              <input type="number" id="skyHeight" step="0.5" min="0.5" placeholder="4">
+            </div>
+          </div>
+          <div class="field">
+            <label for="skyTexture">
+              <span>texture (Panorama name or path)</span>
+              <label class="check-row" style="font-size:10.5px;color:var(--muted)" title="Emit texture: &quot;&quot; to clear custom sky texture">
+                <input type="checkbox" id="skyClearTexture"> clear
+              </label>
+            </label>
+            <input type="text" id="skyTexture" placeholder="(use map parallax)">
+          </div>
+          <div class="field">
+            <label>color [R, G, B, A]</label>
+            <div class="color-row">
+              <input type="color" id="skyColorPicker" value="#000000">
+              <input type="number" id="skyColorA" min="0" max="255" placeholder="Alpha (0)" title="0 = transparent / unused">
+            </div>
+          </div>
+        </div>
+      </div>

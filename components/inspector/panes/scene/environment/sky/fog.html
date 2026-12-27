@@ -1,0 +1,24 @@
+<div class="sub-card">
+        <div class="sub-card-head">
+          <span>Fog</span>
+          <select id="fogEnabled" style="width:auto;padding:2px 6px">
+            <option value="">(default: off)</option>
+            <option value="true">enabled: true</option>
+            <option value="false">enabled: false</option>
+          </select>
+        </div>
+        <div class="grid3">
+          <div class="field">
+            <label>color</label>
+            <input type="color" id="fogColorPicker" value="#000000" style="width:100%">
+          </div>
+          <div class="field">
+            <label for="fogStart">start</label>
+            <input type="number" id="fogStart" step="0.5" min="0" placeholder="12">
+          </div>
+          <div class="field">
+            <label for="fogEnd">end</label>
+            <input type="number" id="fogEnd" step="0.5" min="0.1" placeholder="48">
+          </div>
+        </div>
+      </div>

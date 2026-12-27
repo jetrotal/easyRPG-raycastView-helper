@@ -1,0 +1,12 @@
+<div class="modal-bg" id="pasteModal">
+  <div class="modal">
+    <h2>Paste Raycast JSON (v3 Schema)</h2>
+    <p class="hint">Paste a config matching <code>raycast_json.cpp</code> (<code>player</code>, <code>target</code>, <code>camera</code>, <code>environment</code>, <code>world</code>, <code>sprites</code>).</p>
+    <textarea id="pasteInput" placeholder='{"world":{"tiles":{"upper":{"14":{"mode":"billboard"}}}}}'></textarea>
+    <div class="err-inline" id="pasteErr"></div>
+    <div class="row" style="justify-content:flex-end">
+      <button type="button" id="btnCancelPaste">Cancel</button>
+      <button type="button" id="btnConfirmPaste" class="primary">Load JSON</button>
+    </div>
+  </div>
+</div>

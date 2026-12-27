@@ -1,0 +1,137 @@
+{
+  "tag": "div",
+  "attrs": {
+    "class": "tab-pane",
+    "id": "tab-scene"
+  },
+  "children": [
+    "config_flags.html",
+    {
+      "tag": "details",
+      "attrs": {
+        "class": "section-card",
+        "open": true
+      },
+      "children": [
+        "target_camera/part_1.html",
+        {
+          "tag": "div",
+          "attrs": {
+            "class": "section-body"
+          },
+          "children": [
+            "target_camera/target_target/cam_preview_card.html",
+            "target_camera/target_target/target_target.html",
+            "target_camera/target_target/camposx.html",
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "grid2"
+              },
+              "children": [
+                "target_camera/target_target/camfov/field.html",
+                "target_camera/target_target/camfov/camfov.html"
+              ]
+            },
+            "target_camera/target_target/camrotpitch.html",
+            "target_camera/target_target/camclipfar.html",
+            "target_camera/target_target/projection.html",
+            "target_camera/target_target/delta_camera_delta.html"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "details",
+      "attrs": {
+        "class": "section-card"
+      },
+      "children": [
+        "player/part_1.html",
+        {
+          "tag": "div",
+          "attrs": {
+            "class": "section-body"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "grid2"
+              },
+              "children": [
+                "player/plheight/plheight/field.html",
+                "player/plheight/plheight/plheight.html",
+                "player/plheight/plheight/plradius.html",
+                "player/plheight/plheight/plsteph.html"
+              ]
+            },
+            "player/plheight/plvisible.html"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "details",
+      "attrs": {
+        "class": "section-card"
+      },
+      "children": [
+        "environment/part_1.html",
+        {
+          "tag": "div",
+          "attrs": {
+            "class": "section-body"
+          },
+          "children": [
+            "environment/sky/sky.html",
+            "environment/sky/fog.html",
+            "environment/sky/envsideshade.html"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "details",
+      "attrs": {
+        "class": "section-card"
+      },
+      "children": [
+        "sprites_entities/part_1.html",
+        {
+          "tag": "div",
+          "attrs": {
+            "class": "section-body"
+          },
+          "children": [
+            "sprites_entities/spnull/spnull.html",
+            {
+              "tag": "div",
+              "attrs": {
+                "id": "spritesFields",
+                "style": "display:flex;flex-direction:column;gap:8px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "class": "grid2"
+                  },
+                  "children": [
+                    "sprites_entities/spnull/spritesfields/speventheight/speventheight.html",
+                    "sprites_entities/spnull/spritesfields/speventheight/field.html",
+                    "sprites_entities/spnull/spritesfields/speventheight/spscalex.html",
+                    "sprites_entities/spnull/spritesfields/speventheight/spscaley.html",
+                    "sprites_entities/spnull/spritesfields/speventheight/spworldoffx.html",
+                    "sprites_entities/spnull/spritesfields/speventheight/spworldoffy.html"
+                  ]
+                },
+                "sprites_entities/spnull/spritesfields/field.html"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<div class="cam-preview-card">
+        <div class="cam-preview-bar">
+          <span class="cam-preview-meta" id="camPreviewStatus">320×240 · Loading hero…</span>
+          <span class="row" style="gap:4px">
+            <button type="button" class="btn-sm" id="btnCamPreview3p" title="Toggle 3rd-person camera preset (target.mode = player)">3rd Person</button>
+            <button type="button" class="btn-sm" id="btnCamPreviewReset" title="Reset camera angles, FOV, and projection">Reset</button>
+          </span>
+        </div>
+        <canvas id="camPreviewCanvas" width="320" height="240"></canvas>
+        <div class="cam-preview-meta" id="camPreviewReadout">FOV 60° · Pitch 0° · Yaw 0° · Y 0.50</div>
+        <div class="cam-preview-hint">
+          Drag: pitch / yaw · <code>Shift</code>+Drag: horizon · <code>Alt</code>+Drag: elevation · Wheel: distance / FOV (<code>Shift</code>+Wheel: FOV)
+        </div>
+      </div>
